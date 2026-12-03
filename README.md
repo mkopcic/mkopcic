@@ -20,8 +20,11 @@ Stack: Laravel 13 · Laravel AI SDK · Inertia.js v2 · React 19 · TypeScript �
 **[vpsctl](https://github.com/mkopcic/vpsctl)** &nbsp;·&nbsp; *Go CLI for managing fleets of VPS servers*
 Cobra-based CLI with parallel SSH exec, TCP ping with latency, system updates (apt/yum/apk), systemd service restarts, SQLite-backed job history, and a **REST API + embedded Web UI** (Servers / Execute / History / API tabs — all served from a single Go binary). SSH auth via key, password or interactive prompt. Friendly error translation for the common sudo / unit-not-found cases.
 
-**[react-intertia-laravel](https://github.com/mkopcic/react-intertia-laravel)** &nbsp;·&nbsp; *Codebase running [marijankopcic.from.hr](https://marijankopcic.from.hr)*
+**[marijankopcic.from.hr](https://github.com/mkopcic/marijankopcic.from.hr)** &nbsp;·&nbsp; *Codebase running [marijankopcic.from.hr](https://marijankopcic.from.hr)*
 Laravel 13 + React 19 + Inertia.js v3 + TypeScript SPA. Fortify 2FA, Wayfinder type-safe routes, shadcn/ui, Tailwind v4. Production SEO/observability stack — schema.org JSON-LD, sitemap, GA4, opcodesio Log Viewer at `/log-viewer`, custom dark-themed error pages.
+
+**[mcp-cwp-server](https://github.com/mkopcic/mcp-cwp-server)** &nbsp;·&nbsp; *MCP server for CentOS Web Panel*
+Production-ready MCP Server for CentOS Web Panel (CWP) integration with TypeScript, Zod validation, and enterprise features.
 
 **[rp-mellon-dev.com](https://github.com/mkopcic/rp-mellon-dev.com)** &nbsp;·&nbsp; *Raspberry Pi 4 (2 GB) homelab*
 Docker Compose orchestrating nginx (Alpine), Laravel + PHP 8.4, MariaDB 10.11, Redis 7, phpMyAdmin and Portainer. **Cloudflare Tunnel** for HTTPS without port forwarding — zero-trust alternative to VPN/DDNS. Custom systemd `vscode-cleanup` service that reclaims ~960 MB RAM on boot — resource-conscious engineering on 2 GB hardware.
@@ -34,10 +37,10 @@ Laravel 12 + PostgreSQL + Tabler 1.4 dashboard framework, hand-integrated (no st
 ### Tech stack
 
 ```
-Backend     Laravel 12/13 · PHP 8.4 · Livewire · Volt · Flux UI · Alpine.js · Inertia.js
+Backend     Laravel 12/13 · Laravel Rust · Laravel Go · PHP 8.4 · Livewire · Volt · Flux UI · Alpine.js · Inertia.js
 Frontend    React 19 · Vue.js · TypeScript · Tailwind 4 · shadcn/ui · Tabler · Blade
 Mobile      Laravel Native (iOS & Android)
-Languages   PHP · Go · TypeScript · Bash
+Languages   PHP · Go · Rust · TypeScript · Bash
 DevOps      Linux · Hetzner · Docker · LXC · Proxmox · Nginx · Traefik · Cloudflare Tunnel
 Monitoring  Grafana · Prometheus · log aggregation
 Databases   MySQL · MariaDB · PostgreSQL · SQLite · Redis
@@ -51,6 +54,7 @@ Testing     Pest 3 / 4 · PHPUnit · GitHub Actions CI matrices
 ### Where to find me
 
 - 🌐 [marijankopcic.from.hr](https://marijankopcic.from.hr) — personal site
+- 🗂️ [mkopcic.github.io](https://mkopcic.github.io) — portfolio page
 - 💼 [linkedin.com/in/marijan-kopcic](https://www.linkedin.com/in/marijan-kopcic)
 - 📦 [packagist.org/packages/mkopcic](https://packagist.org/packages/mkopcic/laravel-bot-protection) — published Composer packages
 - 📧 mkopcic@gmail.com
