@@ -1,10 +1,25 @@
 # Hi, I'm Marijan 👋
 
-**Full-stack developer from Osijek. PHP and Linux lover.**
+**Lead Laravel & Backend Engineer · Production Engineering & DevOps · Osijek, Croatia**
 
-Lead Laravel & DevOps Engineer with 15+ years building production SaaS platforms end-to-end — from architecture and code to servers, CI/CD, observability and day-2 operations. Currently maintaining 20+ production applications across 15+ self-managed Hetzner Linux servers.
+Lead Laravel & Backend Engineer with 15+ years building production SaaS platforms end-to-end — from architecture and code to servers, CI/CD, observability and day-2 operations. Currently maintaining 20+ production applications across 15+ self-managed Hetzner Linux servers.
 
 Lately I spend most of my time on **AI agents and MCP integrations inside Laravel apps**, an open-source Laravel package for **AI/bot protection** ([mkopcic/laravel-bot-protection on Packagist](https://packagist.org/packages/mkopcic/laravel-bot-protection)), and Go tooling for VPS / home-lab automation.
+
+**Open to lead roles & projects.** Looking for a lead Laravel / backend engineer for your team or your next project? Reach me at mkopcic@gmail.com.
+
+---
+
+### Production work
+
+**[WDR Cloud Platform](https://willdienstrad.app/)** &nbsp;·&nbsp; *SaaS platform*
+Bike leasing platform covering the full leasing lifecycle: fleet management, document archive, and digital contract signing. Built with Laravel, Livewire, and multi-tenant architecture.
+
+**[FitApp SAAS](https://fitapp.cloud/)** &nbsp;·&nbsp; *Multi-tenant SaaS*
+Multi-tenant fitness tracking platform with subdomain architecture. Features workout planning, nutrition tracking, and client management for fitness professionals. Complex RBAC with real-time updates.
+
+**[Housespilot](https://housespilot.com/)** &nbsp;·&nbsp; *Smart home platform*
+Multi-tenant smart home automation platform powered by headless Home Assistant. Controls lighting, HVAC, blinds, security, and irrigation, all from a single app. Designed for both new builds and existing homes with mobile support.
 
 ---
 
@@ -25,6 +40,9 @@ Laravel 13 + React 19 + Inertia.js v3 + TypeScript SPA. Fortify 2FA, Wayfinder t
 
 **[mcp-cwp-server](https://github.com/mkopcic/mcp-cwp-server)** &nbsp;·&nbsp; *MCP server for CentOS Web Panel*
 Production-ready MCP Server for CentOS Web Panel (CWP) integration with TypeScript, Zod validation, and enterprise features.
+
+**[laravel-demo-mcp](https://github.com/mkopcic/laravel-demo-mcp)** &nbsp;·&nbsp; *MCP server built in Laravel*
+Exposes application data and actions to LLM agents via the Model Context Protocol standard.
 
 **[rp-mellon-dev.com](https://github.com/mkopcic/rp-mellon-dev.com)** &nbsp;·&nbsp; *Raspberry Pi 4 (2 GB) homelab*
 Docker Compose orchestrating nginx (Alpine), Laravel + PHP 8.4, MariaDB 10.11, Redis 7, phpMyAdmin and Portainer. **Cloudflare Tunnel** for HTTPS without port forwarding — zero-trust alternative to VPN/DDNS. Custom systemd `vscode-cleanup` service that reclaims ~960 MB RAM on boot — resource-conscious engineering on 2 GB hardware.
@@ -51,9 +69,18 @@ Auth/Sec    Laravel Fortify · 2FA · OWASP · bot/AI-crawler protection
 Testing     Pest 3 / 4 · PHPUnit · GitHub Actions CI matrices
 ```
 
+### Latest from the blog
+
+- [Laravel Reverb in Production: A Process That Never Stops](https://blog.marijankopcic.from.hr/laravel-reverb-in-production-a-process-that-never-stops)
+- [Memory and OPcache: Settings That Belong on Every Laravel Server](https://blog.marijankopcic.from.hr/memory-and-opcache-settings-for-every-laravel-server)
+- [Apache2 or Nginx for Laravel](https://blog.marijankopcic.from.hr/apache2-or-nginx-for-laravel)
+
+More posts on [blog.marijankopcic.from.hr](https://blog.marijankopcic.from.hr)
+
 ### Where to find me
 
 - 🌐 [marijankopcic.from.hr](https://marijankopcic.from.hr) — personal site
+- ✍️ [blog.marijankopcic.from.hr](https://blog.marijankopcic.from.hr) — blog
 - 🗂️ [mkopcic.github.io](https://mkopcic.github.io) — portfolio page
 - 💼 [linkedin.com/in/marijan-kopcic](https://www.linkedin.com/in/marijan-kopcic)
 - 📦 [packagist.org/packages/mkopcic](https://packagist.org/packages/mkopcic/laravel-bot-protection) — published Composer packages
