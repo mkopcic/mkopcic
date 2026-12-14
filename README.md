@@ -1,12 +1,12 @@
 # Hi, I'm Marijan 👋
 
-**Lead Laravel & Backend Engineer · Production Engineering & DevOps · Osijek, Croatia**
+**Senior Laravel & Full-Stack Engineer · Production Engineering & DevOps · Osijek, Croatia**
 
-Lead Laravel & Backend Engineer with 15+ years building production SaaS platforms end-to-end — from architecture and code to servers, CI/CD, observability and day-2 operations. Currently maintaining 20+ production applications across 15+ self-managed Hetzner Linux servers.
+Senior Laravel & Full-Stack Engineer with 15+ years in IT and 10+ in software development, building production SaaS platforms from architecture and code to servers, CI/CD, observability and day-2 operations. Currently maintaining 20+ production applications across 15+ self-managed Hetzner Linux servers.
 
 Lately I spend most of my time on **AI agents and MCP integrations inside Laravel apps**, an open-source Laravel package for **AI/bot protection** ([mkopcic/laravel-bot-protection on Packagist](https://packagist.org/packages/mkopcic/laravel-bot-protection)), and Go tooling for VPS / home-lab automation.
 
-**Open to lead roles & projects.** Looking for a lead Laravel / backend engineer for your team or your next project? Reach me at mkopcic@gmail.com.
+**Open to senior roles and freelance projects.** Looking for a senior Laravel / full-stack engineer for your team or your next project? Reach me at mkopcic@gmail.com.
 
 ---
 
